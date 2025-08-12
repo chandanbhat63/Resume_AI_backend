@@ -68,3 +68,10 @@ Resume AI is a smart web application that analyzes resumes and provides AI-power
    uvicorn main:app --reload
    ```
 
+   **Chandan bhat**  
+📍 Bangalore, India  
+💼 Frontend Developer | Python | PHP | Full-Stack Enthusiast  
+🔗 [LinkedIn](https://www.linkedin.com/in/chandan-bhat-1885117339/)  
+💻 [GitHub](https://github.com/chandanbhat63)  
+📧 chandanbhat2019@gmail.com  
+
